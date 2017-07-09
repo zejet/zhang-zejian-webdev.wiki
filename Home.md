@@ -6,6 +6,6 @@ Links:
 
 [Web app on Heroku](https://zhang-zejian-webdev.herokuapp.com/)
 
-[Project](https://github.com/zejet/)
+[Project](https://zhang-zejian-webdev.herokuapp.com/project/index.html)
 
-[Assignments](https://github.com/zejet)
+[Assignments](https://zhang-zejian-webdev.herokuapp.com/assignment/)
