@@ -6,7 +6,6 @@ Links:
 
 [Web app on Heroku](https://zhang-zejian-webdev.herokuapp.com/)
 
-[Project]
+[Project](about:black)
 
-[Assignments]
-
+[Assignments](about:black)
