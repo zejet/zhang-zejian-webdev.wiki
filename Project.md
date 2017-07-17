@@ -1,0 +1,2 @@
+## Problem statement
+Music listener sometimes get bored by mainstream music, but they find it troublesome to find new, non-mainstream music. For undiscovered music artists, it is also tough to get their songs published and listened by normal music listeners. On our platform, we want to remove the burden of advertising and marketing, enable users to explore a music world with many different music styles, and support the songs they love to be published.
