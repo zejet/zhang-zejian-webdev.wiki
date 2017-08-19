@@ -18,7 +18,7 @@ A general user can create and modify playlists on his homepage.
 
 A musician can upload and modify songs, accept or reject transactions on his home page by switch the left panel to different modes.
 
-A critic can write reviews on a song's detail page and modify reviews on his home page.
+A critic can write reviews on a song's detail page and modify reviews on his homepage.
 
 A publisher can offer transactions on a song's detail page and cancel transactions on his homepage.
 
@@ -36,6 +36,9 @@ A transaction can be created involving a song on the song's detail page by a pub
 
 A publisher can click the "search" button on the left menu. In this page, the publisher can type the content he wants to search a third party API. 
 
-## Interaction with third party API contents
+## Interaction with third-party API contents
 
 A publisher can click on the song's name to see detailed information about the song and can click the download button on the left of the name of the song to add the song to our local database. All user can see the added songs on the explore page.
+
+# Youtube Video:
+[Project Introduction](https://www.youtube.com/watch?v=-QMCZLF8p3c&feature=youtu.be)
